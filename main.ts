@@ -23,7 +23,7 @@ import { dirname } from "node:path";
 // lands as a punchline because the mistreatment comes first.
 const injury = "The wind flipped me inside out";
 const insult = "you called it 'broken'";
-const abandonment = "and left me in a taxi";
+const abandonment = "and left me dripping in a taxi";
 const verdict = "so yes, I retired";
 const demand = "a canopy with eight ribs deserves at least one dry day off";
 
@@ -48,6 +48,9 @@ if (!excuse.includes("I retired")) {
 }
 if (!excuse.includes("eight ribs")) {
   throw new Error("the rib count is the umbrella-specific detail");
+}
+if (!excuse.includes("dripping")) {
+  throw new Error("the umbrella was left wet, not just left");
 }
 if (!excuse.endsWith("day off.")) {
   throw new Error("the demand for a dry day has to close the line");
